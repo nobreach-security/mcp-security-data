@@ -1,0 +1,60 @@
+name: Refresh data
+
+# Once a day, download the latest published files from nobreachsecurity.com
+# and commit them only if something changed. No secrets are used.
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Download the latest files
+        run: |
+          set -euo pipefail
+          mkdir -p data
+          while read -r slug; do
+            case "$slug" in ''|'#'*) continue ;; esac
+            if ! printf '%s' "$slug" | grep -Eq '^[a-z0-9-]+$'; then
+              echo "Bad name in datasets.txt: $slug"; exit 1
+            fi
+            for ext in csv json; do
+              url="https://www.nobreachsecurity.com/tools/${slug}/data.${ext}"
+              tmp="$(mktemp)"
+              curl --fail --silent --show-error --location \
+                --proto '=https' --proto-redir '=https' \
+                --max-time 60 --max-filesize 5000000 \
+                --user-agent "nobreach-open-data-refresh" \
+                --output "$tmp" "$url"
+              if head -c 512 "$tmp" | grep -qi '<html'; then
+                echo "Got a web page instead of data from $url"; exit 1
+              fi
+              if [ "$ext" = "json" ]; then python3 -m json.tool "$tmp" > /dev/null; fi
+              mv "$tmp" "data/${slug}.${ext}"
+            done
+          done < datasets.txt
+
+      - name: Commit if anything changed
+        run: |
+          set -euo pipefail
+          git add data
+          if git diff --cached --quiet; then
+            echo "No change today"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Data refreshed $(date -u +%Y-%m-%d)"
+          git push
