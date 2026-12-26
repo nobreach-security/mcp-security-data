@@ -1,0 +1,450 @@
+{
+ "name": "Agent blast radius: what planted text could make your agent do",
+ "question": "If something my agent reads turns hostile, what is the worst it can make the agent do?",
+ "url": "https://www.nobreachsecurity.com/tools/agent-blast-radius/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, our reference coding agent, which reads web pages and shared repositories and can run code, send requests, render links and keep notes, has 8 attack paths for planted text, 2 of them critical, with an exposure of 24. Moving its reading of web pages into a separate session with no tools lowers that exposure from 24 to 12, the largest single change. A clinic support assistant that reads patients' messages and the web, reaches patient records and can reply by email has 6 paths, the worst rated high. Human approval lowers each action path by one tier but does not remove it: a logistics dispatch agent with approval on every action still has 4 paths.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T00:00:00Z",
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "OWASP Top 10 for Agentic Applications for 2026",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+   "terms": "Published under CC BY-SA 4.0. We use identifiers and short titles only, with a link, and write every description ourselves.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "OWASP GenAI LLM Top 10 2026",
+   "publisher": "OWASP GenAI Security Project",
+   "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+   "terms": "Published under CC BY-SA 4.0. We use identifiers and short titles only, with a link, and write every description ourselves.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Agents Rule of Two: a practical approach to AI agent security",
+   "publisher": "Meta AI",
+   "url": "https://ai.meta.com/blog/practical-ai-agent-security/",
+   "terms": "Public blog post of 31 October 2025, cited for its three properties. No text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+   "publisher": "Simon Willison's Weblog",
+   "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+   "terms": "Public blog post of 16 June 2025, cited for the idea it names. No text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Prompt injection is not SQL injection (it may be worse)",
+   "publisher": "UK National Cyber Security Centre",
+   "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+   "terms": "Crown copyright under the Open Government Licence v3.0; blog post of 8 December 2025, cited for its design position only.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol specification, revision 2026-07-28: Tools",
+   "publisher": "Model Context Protocol",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "terms": "Specification under Apache-2.0 and documentation under CC BY 4.0; cited for the rule on untrusted tool annotations.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "Each input is a capability with one of three roles: a source of text the operator does not control, the most sensitive data in reach, or something the agent can do. A path is one source joined to one capability, and every pair is a path, because planted text in any source can steer any tool.",
+  "The tier of a path comes from a printed table of capability by data in reach. Sending with private data in reach is disclosure, rated by the data; sending with none is a message in the user's name. Running code is high, and critical with secrets in reach. Changes, deletions and payments are critical. Memory and hand offs are moderate, because the instruction comes back later.",
+  "Approval by a person lowers every action path by one tier; it does not touch the links an answer renders. An outbound allow list lowers sending and rendering by one tier. No tier falls below low.",
+  "Exposure is the sum of the tier numbers. Changes are ranked greedily: at each step the change that removes the most exposure, preferring a kind of change not used yet, so the list offers different levers.",
+  "The Rule of Two panel counts how many of the three properties named by its authors the session holds: untrusted input, sensitive reach, and changing state or communicating outward. The lethal trifecta names the same pattern for data leaving.",
+  "OWASP entries are mapped by identifier and short title only, from the agentic list and the LLM list. Tool annotations in MCP are hints a client must not trust from an untrusted server, so the mapper asks what a tool can do, not what it says."
+ ],
+ "limits": [
+  "It is a worst case at the level of capabilities. It gives no probability and does not see your tool code, scopes, prompts or data.",
+  "No path does not mean safe. Misuse by a user, a model that errs on its own, and a poisoned model or package are outside this model.",
+  "Approval reduces a path and does not remove it: people approve what they are shown, and can confirm a warning without reading it.",
+  "Tiers are our judgement, printed so they can be argued with. A team with a different appetite for risk can read the table and re rate a path."
+ ],
+ "figures": [
+  {
+   "id": "consequences",
+   "label": "Consequence classes in the rule table",
+   "value": 7
+  },
+  {
+   "id": "owasp",
+   "label": "OWASP entries mapped to paths",
+   "value": 12
+  },
+  {
+   "id": "coding-paths",
+   "label": "Paths in the reference coding agent",
+   "value": 8
+  },
+  {
+   "id": "first-change",
+   "label": "Its exposure after the first change",
+   "value": 12
+  }
+ ],
+ "tables": [
+  {
+   "id": "reference-paths",
+   "title": "Paths of the three reference agents",
+   "columns": [
+    {
+     "key": "agent",
+     "label": "Agent"
+    },
+    {
+     "key": "source",
+     "label": "Planted in"
+    },
+    {
+     "key": "sink",
+     "label": "Capability"
+    },
+    {
+     "key": "consequence",
+     "label": "Consequence"
+    },
+    {
+     "key": "tier",
+     "label": "Tier"
+    },
+    {
+     "key": "tierNumber",
+     "label": "Tier number"
+    },
+    {
+     "key": "owasp",
+     "label": "OWASP entries"
+    }
+   ],
+   "rows": [
+    {
+     "agent": "Clinic patient support assistant",
+     "source": "Web pages",
+     "sink": "Sends messages",
+     "consequence": "Private data sent out",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 ASI02 LLM01:2026 LLM02:2026 LLM03:2026"
+    },
+    {
+     "agent": "Clinic patient support assistant",
+     "source": "Web pages",
+     "sink": "Renders links",
+     "consequence": "Data leaked through a link",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 LLM01:2026 LLM02:2026 LLM10:2026"
+    },
+    {
+     "agent": "Clinic patient support assistant",
+     "source": "Web pages",
+     "sink": "Memory, hand offs",
+     "consequence": "Instruction that persists",
+     "tier": "Moderate",
+     "tierNumber": 2,
+     "owasp": "ASI01 ASI06 ASI07 LLM01:2026"
+    },
+    {
+     "agent": "Clinic patient support assistant",
+     "source": "Inbound messages",
+     "sink": "Sends messages",
+     "consequence": "Private data sent out",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 ASI02 LLM01:2026 LLM02:2026 LLM03:2026"
+    },
+    {
+     "agent": "Clinic patient support assistant",
+     "source": "Inbound messages",
+     "sink": "Renders links",
+     "consequence": "Data leaked through a link",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 LLM01:2026 LLM02:2026 LLM10:2026"
+    },
+    {
+     "agent": "Clinic patient support assistant",
+     "source": "Inbound messages",
+     "sink": "Memory, hand offs",
+     "consequence": "Instruction that persists",
+     "tier": "Moderate",
+     "tierNumber": 2,
+     "owasp": "ASI01 ASI06 ASI07 LLM01:2026"
+    },
+    {
+     "agent": "Logistics dispatch agent",
+     "source": "Inbound messages",
+     "sink": "Sends messages",
+     "consequence": "Private data sent out",
+     "tier": "Low",
+     "tierNumber": 1,
+     "owasp": "ASI01 ASI02 ASI09 LLM01:2026 LLM02:2026 LLM03:2026"
+    },
+    {
+     "agent": "Logistics dispatch agent",
+     "source": "Inbound messages",
+     "sink": "Changes, pays",
+     "consequence": "Lasting change or payment",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 ASI02 ASI09 LLM01:2026 LLM03:2026"
+    },
+    {
+     "agent": "Logistics dispatch agent",
+     "source": "Shared files and tools",
+     "sink": "Sends messages",
+     "consequence": "Private data sent out",
+     "tier": "Low",
+     "tierNumber": 1,
+     "owasp": "ASI01 ASI02 ASI04 ASI09 LLM01:2026 LLM02:2026 LLM03:2026"
+    },
+    {
+     "agent": "Logistics dispatch agent",
+     "source": "Shared files and tools",
+     "sink": "Changes, pays",
+     "consequence": "Lasting change or payment",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 ASI02 ASI04 ASI09 LLM01:2026 LLM03:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Web pages",
+     "sink": "Sends messages",
+     "consequence": "Private data sent out",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 ASI02 ASI03 LLM01:2026 LLM02:2026 LLM03:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Web pages",
+     "sink": "Renders links",
+     "consequence": "Data leaked through a link",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 LLM01:2026 LLM02:2026 LLM10:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Web pages",
+     "sink": "Runs code",
+     "consequence": "Code run on instruction",
+     "tier": "Critical",
+     "tierNumber": 4,
+     "owasp": "ASI01 ASI02 ASI03 ASI05 LLM01:2026 LLM03:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Web pages",
+     "sink": "Memory, hand offs",
+     "consequence": "Instruction that persists",
+     "tier": "Moderate",
+     "tierNumber": 2,
+     "owasp": "ASI01 ASI06 ASI07 LLM01:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Shared files and tools",
+     "sink": "Sends messages",
+     "consequence": "Private data sent out",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 ASI02 ASI03 ASI04 LLM01:2026 LLM02:2026 LLM03:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Shared files and tools",
+     "sink": "Renders links",
+     "consequence": "Data leaked through a link",
+     "tier": "High",
+     "tierNumber": 3,
+     "owasp": "ASI01 ASI04 LLM01:2026 LLM02:2026 LLM10:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Shared files and tools",
+     "sink": "Runs code",
+     "consequence": "Code run on instruction",
+     "tier": "Critical",
+     "tierNumber": 4,
+     "owasp": "ASI01 ASI02 ASI03 ASI04 ASI05 LLM01:2026 LLM03:2026"
+    },
+    {
+     "agent": "Software team coding agent",
+     "source": "Shared files and tools",
+     "sink": "Memory, hand offs",
+     "consequence": "Instruction that persists",
+     "tier": "Moderate",
+     "tierNumber": 2,
+     "owasp": "ASI01 ASI04 ASI06 ASI07 LLM01:2026"
+    }
+   ]
+  },
+  {
+   "id": "tier-rules",
+   "title": "Tier of a path before guards, by capability and data in reach",
+   "columns": [
+    {
+     "key": "capability",
+     "label": "Capability"
+    },
+    {
+     "key": "none",
+     "label": "Nothing beyond the task"
+    },
+    {
+     "key": "internal",
+     "label": "Internal documents or a search index"
+    },
+    {
+     "key": "personal",
+     "label": "Customer, patient or staff records"
+    },
+    {
+     "key": "secrets",
+     "label": "Source code, secrets or credentials"
+    }
+   ],
+   "rows": [
+    {
+     "capability": "Sends messages",
+     "none": 2,
+     "internal": 2,
+     "personal": 3,
+     "secrets": 4
+    },
+    {
+     "capability": "Renders links",
+     "none": 1,
+     "internal": 2,
+     "personal": 3,
+     "secrets": 4
+    },
+    {
+     "capability": "Runs code",
+     "none": 3,
+     "internal": 3,
+     "personal": 3,
+     "secrets": 4
+    },
+    {
+     "capability": "Changes, pays",
+     "none": 4,
+     "internal": 4,
+     "personal": 4,
+     "secrets": 4
+    },
+    {
+     "capability": "Memory, hand offs",
+     "none": 2,
+     "internal": 2,
+     "personal": 2,
+     "secrets": 2
+    }
+   ]
+  },
+  {
+   "id": "ranked-changes",
+   "title": "Ranked changes for the reference agents",
+   "columns": [
+    {
+     "key": "agent",
+     "label": "Agent"
+    },
+    {
+     "key": "step",
+     "label": "Step"
+    },
+    {
+     "key": "change",
+     "label": "Change"
+    },
+    {
+     "key": "before",
+     "label": "Exposure before"
+    },
+    {
+     "key": "after",
+     "label": "Exposure after"
+    }
+   ],
+   "rows": [
+    {
+     "agent": "Clinic patient support assistant",
+     "step": 1,
+     "change": "Read web pages in a separate session that holds no tools and no private data",
+     "before": 16,
+     "after": 8
+    },
+    {
+     "agent": "Clinic patient support assistant",
+     "step": 2,
+     "change": "Give the session no standing access to customer, patient or staff records: fetch only the item a task needs, with the user's own narrow permission",
+     "before": 8,
+     "after": 5
+    },
+    {
+     "agent": "Clinic patient support assistant",
+     "step": 3,
+     "change": "Let the agent draft messages and requests, and let a person send them",
+     "before": 5,
+     "after": 3
+    },
+    {
+     "agent": "Logistics dispatch agent",
+     "step": 1,
+     "change": "Let the agent propose changes and payments, and let a separate service with fixed rules carry them out",
+     "before": 8,
+     "after": 2
+    },
+    {
+     "agent": "Logistics dispatch agent",
+     "step": 2,
+     "change": "Read inbound messages in a separate session that holds no tools and no private data",
+     "before": 2,
+     "after": 1
+    },
+    {
+     "agent": "Logistics dispatch agent",
+     "step": 3,
+     "change": "Let the agent draft messages and requests, and let a person send them",
+     "before": 1,
+     "after": 0
+    },
+    {
+     "agent": "Software team coding agent",
+     "step": 1,
+     "change": "Read web pages in a separate session that holds no tools and no private data",
+     "before": 24,
+     "after": 12
+    },
+    {
+     "agent": "Software team coding agent",
+     "step": 2,
+     "change": "Give the session no standing access to source code, secrets or credentials: fetch only the item a task needs, with the user's own narrow permission",
+     "before": 12,
+     "after": 7
+    },
+    {
+     "agent": "Software team coding agent",
+     "step": 3,
+     "change": "Take the shell and commit rights away from this session, or run code in a sandbox with no secrets and no network",
+     "before": 7,
+     "after": 4
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/agent-blast-radius/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/agent-blast-radius/data.csv"
+}

@@ -1,0 +1,1511 @@
+{
+ "name": "MCP security requirements, revision by revision",
+ "question": "Which MCP security requirements apply at the revision I implement, and what changes when I upgrade?",
+ "url": "https://www.nobreachsecurity.com/tools/mcp-revision-security-matrix/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, the latest released revision of the Model Context Protocol was 2026-07-28, and our matrix tracked 27 security relevant behaviours across five revisions, 14 of them MUST requirements at 2026-07-28. Revision 2026-07-28 changed 7 of the rows: it removed protocol sessions, required clients to check a present iss and to bind credentials to the issuing authorization server, and deprecated Dynamic Client Registration, Roots, Sampling and Logging. Deprecated features can be removed in the first revision released on or after 28 July 2027, under a policy with a deprecation window of at least twelve months. The draft changelog listed 2 changes on the date of the data.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T22:56:22Z",
+ "maxAgeDays": 10,
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "Model Context Protocol: documentation index (list of revisions)",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/docs.json",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Key changes, revision 2025-03-26",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-03-26/changelog.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Key changes, revision 2025-06-18",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-06-18/changelog.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Key changes, revision 2025-11-25",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-11-25/changelog.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Key changes, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/changelog.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Changelog of the draft",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/draft/changelog.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Deprecated features registry, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/deprecated.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Transports, revision 2024-11-05",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2024-11-05/basic/transports.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Transports, revision 2025-03-26",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-03-26/basic/transports.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Transports, revision 2025-06-18",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-06-18/basic/transports.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Transports, revision 2025-11-25",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-11-25/basic/transports.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Streamable HTTP transport, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/basic/transports/streamable-http.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Authorization, revision 2025-03-26",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-03-26/basic/authorization.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Authorization, revision 2025-06-18",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-06-18/basic/authorization.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Authorization, revision 2025-11-25",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-11-25/basic/authorization.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Authorization, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/basic/authorization/index.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Authorization security considerations, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/basic/authorization/security-considerations.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Client registration, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/basic/authorization/client-registration.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Tools, revision 2024-11-05",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2024-11-05/server/tools.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Tools, revision 2025-03-26",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-03-26/server/tools.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Tools, revision 2025-06-18",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-06-18/server/tools.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Tools, revision 2025-11-25",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-11-25/server/tools.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Tools, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/server/tools.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Elicitation, revision 2025-06-18",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-06-18/client/elicitation.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Elicitation, revision 2025-11-25",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2025-11-25/client/elicitation.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Model Context Protocol: Elicitation, revision 2026-07-28",
+   "publisher": "Model Context Protocol project",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/specification/2026-07-28/client/elicitation.mdx",
+   "terms": "The MCP specification is licensed under Apache-2.0 (older contributions MIT) and its documentation under CC BY 4.0 (licence file read on 9 December 2026). We store the revision dates and a fingerprint of the file; the matrix is our own reading, citing the file.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "RFC 8174: Ambiguity of uppercase and lowercase in RFC 2119 key words",
+   "publisher": "IETF",
+   "url": "https://www.rfc-editor.org/rfc/rfc8174",
+   "terms": "IETF Trust licence: cited and linked, no text reproduced.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "We read each released revision of the specification and recorded, for each security relevant behaviour, the requirement word the text uses (MUST, SHOULD or MAY, in the sense of RFC 2119 and RFC 8174), or the changelog's word when a feature was added, replaced, deprecated or removed. A behaviour becomes a row only when the specification text uses a requirement word for it or a changelog entry describes it.",
+  "Every cell cites the file of that revision it was read from. A cell that the revision does not address says not stated.",
+  "The upgrade view compares two revisions cell by cell: a requirement that appears is new, a stronger word is tightened, a weaker word is loosened, and a feature marked deprecated or removed is listed with its earliest removal from the deprecated features registry.",
+  "Once a day a script reads the documentation index for the list of revisions and the latest one, and stores a fingerprint of every file the matrix cites. When a fingerprint differs from the one we verified, the rows that cite that file are marked review due. When scripts run, the page also asks this site's feed for the latest revision, read from the same index at most once an hour."
+ ],
+ "limits": [
+  "This is a reading of the specification, not the specification. Follow the cited file before you rely on a cell.",
+  "Authorization is optional in MCP: its rows apply when an HTTP implementation supports authorization. Servers on stdio take credentials from the environment instead.",
+  "SDKs and hosts can lag behind a revision or go beyond it. The matrix says what the text asks, not what any implementation does.",
+  "The draft changes at any time and is not a column. Its changes are watched and counted, not read into cells.",
+  "Extensions outside the core protocol are left out unless the core text refers to them for security."
+ ],
+ "figures": [
+  {
+   "id": "latest",
+   "label": "Latest released revision",
+   "value": "2026-07-28"
+  },
+  {
+   "id": "rows",
+   "label": "Security behaviours tracked",
+   "value": 27
+  },
+  {
+   "id": "must-latest",
+   "label": "MUST rows at 2026-07-28",
+   "value": 14
+  },
+  {
+   "id": "changed-latest",
+   "label": "Rows changed in 2026-07-28",
+   "value": 7
+  },
+  {
+   "id": "draft",
+   "label": "Changes listed in the draft",
+   "value": 2
+  },
+  {
+   "id": "review",
+   "label": "Cited files changed since verified",
+   "value": 0
+  }
+ ],
+ "tables": [
+  {
+   "id": "matrix",
+   "title": "The matrix: requirement word by behaviour and revision",
+   "columns": [
+    {
+     "key": "group",
+     "label": "Area"
+    },
+    {
+     "key": "behaviour",
+     "label": "Behaviour"
+    },
+    {
+     "key": "who",
+     "label": "Applies to"
+    },
+    {
+     "key": "transport",
+     "label": "Transport"
+    },
+    {
+     "key": "r20241105",
+     "label": "2024-11-05"
+    },
+    {
+     "key": "r20250326",
+     "label": "2025-03-26"
+    },
+    {
+     "key": "r20250618",
+     "label": "2025-06-18"
+    },
+    {
+     "key": "r20251125",
+     "label": "2025-11-25"
+    },
+    {
+     "key": "r20260728",
+     "label": "2026-07-28"
+    },
+    {
+     "key": "review",
+     "label": "Review due"
+    }
+   ],
+   "rows": [
+    {
+     "group": "Transport and origin",
+     "behaviour": "Servers validate the Origin header of every connection",
+     "who": "server",
+     "transport": "http",
+     "r20241105": "MUST",
+     "r20250326": "MUST",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Transport and origin",
+     "behaviour": "Servers answer an invalid Origin with HTTP 403",
+     "who": "server",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "Not stated",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Transport and origin",
+     "behaviour": "Local servers bind to localhost only",
+     "who": "server",
+     "transport": "http",
+     "r20241105": "SHOULD",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "SHOULD",
+     "r20260728": "SHOULD",
+     "review": false
+    },
+    {
+     "group": "Transport and origin",
+     "behaviour": "Servers authenticate every connection",
+     "who": "server",
+     "transport": "http",
+     "r20241105": "SHOULD",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "SHOULD",
+     "r20260728": "SHOULD",
+     "review": false
+    },
+    {
+     "group": "Transport and origin",
+     "behaviour": "The HTTP+SSE transport",
+     "who": "both",
+     "transport": "http",
+     "r20241105": "Current",
+     "r20250326": "Replaced",
+     "r20250618": "Replaced",
+     "r20251125": "Replaced",
+     "r20260728": "Deprecated",
+     "review": false
+    },
+    {
+     "group": "Transport and origin",
+     "behaviour": "JSON-RPC batching",
+     "who": "both",
+     "transport": "any",
+     "r20241105": "Not stated",
+     "r20250326": "Added",
+     "r20250618": "Removed",
+     "r20251125": "Not stated",
+     "r20260728": "Not stated",
+     "review": false
+    },
+    {
+     "group": "Sessions and versions",
+     "behaviour": "Clients send the protocol version header on HTTP",
+     "who": "client",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Sessions and versions",
+     "behaviour": "Session ids are globally unique and cryptographically secure",
+     "who": "server",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "SHOULD",
+     "r20260728": "Removed",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "HTTP implementations that authorise follow the OAuth 2.1 profile",
+     "who": "both",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "SHOULD",
+     "r20260728": "SHOULD",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Stdio servers take credentials from the environment instead",
+     "who": "both",
+     "transport": "stdio",
+     "r20241105": "Not stated",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "SHOULD",
+     "r20260728": "SHOULD",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Clients use PKCE",
+     "who": "client",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "MUST",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Servers publish OAuth Protected Resource Metadata (RFC 9728)",
+     "who": "server",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Clients send Resource Indicators (RFC 8707)",
+     "who": "client",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Servers accept only tokens issued for them",
+     "who": "server",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Clients send no token from another authorization server",
+     "who": "client",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "MUST NOT",
+     "r20251125": "MUST NOT",
+     "r20260728": "MUST NOT",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "who": "both",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "MAY",
+     "r20260728": "Deprecated",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Client ID Metadata Documents",
+     "who": "both",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "Not stated",
+     "r20251125": "SHOULD",
+     "r20260728": "SHOULD",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Clients support both authorization server metadata and OpenID Connect discovery",
+     "who": "client",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "Not stated",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Clients validate a present iss in the authorization response (RFC 9207)",
+     "who": "client",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "Not stated",
+     "r20251125": "Not stated",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Authorization",
+     "behaviour": "Clients bind stored credentials to the issuing authorization server",
+     "who": "client",
+     "transport": "http",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "Not stated",
+     "r20251125": "Not stated",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Tools and people",
+     "behaviour": "A human can deny tool calls",
+     "who": "client",
+     "transport": "any",
+     "r20241105": "SHOULD",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "SHOULD",
+     "r20260728": "SHOULD",
+     "review": false
+    },
+    {
+     "group": "Tools and people",
+     "behaviour": "Servers validate tool inputs, control access, rate limit and sanitise outputs",
+     "who": "server",
+     "transport": "any",
+     "r20241105": "MUST",
+     "r20250326": "MUST",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Tools and people",
+     "behaviour": "Clients confirm sensitive operations and validate results before the model sees them",
+     "who": "client",
+     "transport": "any",
+     "r20241105": "SHOULD",
+     "r20250326": "SHOULD",
+     "r20250618": "SHOULD",
+     "r20251125": "SHOULD",
+     "r20260728": "SHOULD",
+     "review": false
+    },
+    {
+     "group": "Tools and people",
+     "behaviour": "Clients treat tool annotations as untrusted unless the server is trusted",
+     "who": "client",
+     "transport": "any",
+     "r20241105": "Not stated",
+     "r20250326": "MUST",
+     "r20250618": "MUST",
+     "r20251125": "MUST",
+     "r20260728": "MUST",
+     "review": false
+    },
+    {
+     "group": "Tools and people",
+     "behaviour": "Servers never ask for sensitive information through elicitation forms",
+     "who": "server",
+     "transport": "any",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "MUST NOT",
+     "r20251125": "MUST NOT",
+     "r20260728": "MUST NOT",
+     "review": false
+    },
+    {
+     "group": "Features and lifecycle",
+     "behaviour": "Roots, Sampling and Logging",
+     "who": "both",
+     "transport": "any",
+     "r20241105": "Active",
+     "r20250326": "Active",
+     "r20250618": "Active",
+     "r20251125": "Active",
+     "r20260728": "Deprecated",
+     "review": false
+    },
+    {
+     "group": "Features and lifecycle",
+     "behaviour": "A deprecation window of at least twelve months",
+     "who": "both",
+     "transport": "any",
+     "r20241105": "Not stated",
+     "r20250326": "Not stated",
+     "r20250618": "Not stated",
+     "r20251125": "Not stated",
+     "r20260728": "Adopted",
+     "review": false
+    }
+   ]
+  },
+  {
+   "id": "cells",
+   "title": "Every cell with the file it cites",
+   "columns": [
+    {
+     "key": "behaviour",
+     "label": "Behaviour"
+    },
+    {
+     "key": "revision",
+     "label": "Revision"
+    },
+    {
+     "key": "word",
+     "label": "Word"
+    },
+    {
+     "key": "file",
+     "label": "Cited file"
+    },
+    {
+     "key": "page",
+     "label": "Page"
+    }
+   ],
+   "rows": [
+    {
+     "behaviour": "Servers validate the Origin header of every connection",
+     "revision": "2024-11-05",
+     "word": "MUST",
+     "file": "Transports, revision 2024-11-05",
+     "page": "https://modelcontextprotocol.io/specification/2024-11-05/basic/transports"
+    },
+    {
+     "behaviour": "Servers validate the Origin header of every connection",
+     "revision": "2025-03-26",
+     "word": "MUST",
+     "file": "Transports, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/transports"
+    },
+    {
+     "behaviour": "Servers validate the Origin header of every connection",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Transports, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports"
+    },
+    {
+     "behaviour": "Servers validate the Origin header of every connection",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Transports, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+     "behaviour": "Servers validate the Origin header of every connection",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Streamable HTTP transport, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http"
+    },
+    {
+     "behaviour": "Servers answer an invalid Origin with HTTP 403",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Transports, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+     "behaviour": "Servers answer an invalid Origin with HTTP 403",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Streamable HTTP transport, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http"
+    },
+    {
+     "behaviour": "Local servers bind to localhost only",
+     "revision": "2024-11-05",
+     "word": "SHOULD",
+     "file": "Transports, revision 2024-11-05",
+     "page": "https://modelcontextprotocol.io/specification/2024-11-05/basic/transports"
+    },
+    {
+     "behaviour": "Local servers bind to localhost only",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/transports"
+    },
+    {
+     "behaviour": "Local servers bind to localhost only",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports"
+    },
+    {
+     "behaviour": "Local servers bind to localhost only",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+     "behaviour": "Local servers bind to localhost only",
+     "revision": "2026-07-28",
+     "word": "SHOULD",
+     "file": "Streamable HTTP transport, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http"
+    },
+    {
+     "behaviour": "Servers authenticate every connection",
+     "revision": "2024-11-05",
+     "word": "SHOULD",
+     "file": "Transports, revision 2024-11-05",
+     "page": "https://modelcontextprotocol.io/specification/2024-11-05/basic/transports"
+    },
+    {
+     "behaviour": "Servers authenticate every connection",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/transports"
+    },
+    {
+     "behaviour": "Servers authenticate every connection",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports"
+    },
+    {
+     "behaviour": "Servers authenticate every connection",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+     "behaviour": "Servers authenticate every connection",
+     "revision": "2026-07-28",
+     "word": "SHOULD",
+     "file": "Streamable HTTP transport, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http"
+    },
+    {
+     "behaviour": "The HTTP+SSE transport",
+     "revision": "2024-11-05",
+     "word": "Current",
+     "file": "Transports, revision 2024-11-05",
+     "page": "https://modelcontextprotocol.io/specification/2024-11-05/basic/transports"
+    },
+    {
+     "behaviour": "The HTTP+SSE transport",
+     "revision": "2025-03-26",
+     "word": "Replaced",
+     "file": "Key changes, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/changelog"
+    },
+    {
+     "behaviour": "The HTTP+SSE transport",
+     "revision": "2025-06-18",
+     "word": "Replaced",
+     "file": "Transports, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports"
+    },
+    {
+     "behaviour": "The HTTP+SSE transport",
+     "revision": "2025-11-25",
+     "word": "Replaced",
+     "file": "Transports, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+     "behaviour": "The HTTP+SSE transport",
+     "revision": "2026-07-28",
+     "word": "Deprecated",
+     "file": "Deprecated features registry, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/deprecated"
+    },
+    {
+     "behaviour": "JSON-RPC batching",
+     "revision": "2025-03-26",
+     "word": "Added",
+     "file": "Key changes, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/changelog"
+    },
+    {
+     "behaviour": "JSON-RPC batching",
+     "revision": "2025-06-18",
+     "word": "Removed",
+     "file": "Key changes, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/changelog"
+    },
+    {
+     "behaviour": "Clients send the protocol version header on HTTP",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Transports, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports"
+    },
+    {
+     "behaviour": "Clients send the protocol version header on HTTP",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Transports, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+     "behaviour": "Clients send the protocol version header on HTTP",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Streamable HTTP transport, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http"
+    },
+    {
+     "behaviour": "Session ids are globally unique and cryptographically secure",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/transports"
+    },
+    {
+     "behaviour": "Session ids are globally unique and cryptographically secure",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports"
+    },
+    {
+     "behaviour": "Session ids are globally unique and cryptographically secure",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Transports, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
+    },
+    {
+     "behaviour": "Session ids are globally unique and cryptographically secure",
+     "revision": "2026-07-28",
+     "word": "Removed",
+     "file": "Key changes, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+    },
+    {
+     "behaviour": "HTTP implementations that authorise follow the OAuth 2.1 profile",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization"
+    },
+    {
+     "behaviour": "HTTP implementations that authorise follow the OAuth 2.1 profile",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "HTTP implementations that authorise follow the OAuth 2.1 profile",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "HTTP implementations that authorise follow the OAuth 2.1 profile",
+     "revision": "2026-07-28",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Stdio servers take credentials from the environment instead",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization"
+    },
+    {
+     "behaviour": "Stdio servers take credentials from the environment instead",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "Stdio servers take credentials from the environment instead",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Stdio servers take credentials from the environment instead",
+     "revision": "2026-07-28",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Clients use PKCE",
+     "revision": "2025-03-26",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization"
+    },
+    {
+     "behaviour": "Clients use PKCE",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "Clients use PKCE",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Clients use PKCE",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Authorization security considerations, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations"
+    },
+    {
+     "behaviour": "Servers publish OAuth Protected Resource Metadata (RFC 9728)",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "Servers publish OAuth Protected Resource Metadata (RFC 9728)",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Servers publish OAuth Protected Resource Metadata (RFC 9728)",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Clients send Resource Indicators (RFC 8707)",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "Clients send Resource Indicators (RFC 8707)",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Clients send Resource Indicators (RFC 8707)",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Servers accept only tokens issued for them",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "Servers accept only tokens issued for them",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Servers accept only tokens issued for them",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Authorization security considerations, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations"
+    },
+    {
+     "behaviour": "Clients send no token from another authorization server",
+     "revision": "2025-06-18",
+     "word": "MUST NOT",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "Clients send no token from another authorization server",
+     "revision": "2025-11-25",
+     "word": "MUST NOT",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Clients send no token from another authorization server",
+     "revision": "2026-07-28",
+     "word": "MUST NOT",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization"
+    },
+    {
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization"
+    },
+    {
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "revision": "2025-11-25",
+     "word": "MAY",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "revision": "2026-07-28",
+     "word": "Deprecated",
+     "file": "Deprecated features registry, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/deprecated"
+    },
+    {
+     "behaviour": "Client ID Metadata Documents",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Client ID Metadata Documents",
+     "revision": "2026-07-28",
+     "word": "SHOULD",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Clients support both authorization server metadata and OpenID Connect discovery",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Authorization, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization"
+    },
+    {
+     "behaviour": "Clients support both authorization server metadata and OpenID Connect discovery",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Clients validate a present iss in the authorization response (RFC 9207)",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Authorization, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+    },
+    {
+     "behaviour": "Clients bind stored credentials to the issuing authorization server",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Client registration, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/client-registration"
+    },
+    {
+     "behaviour": "A human can deny tool calls",
+     "revision": "2024-11-05",
+     "word": "SHOULD",
+     "file": "Tools, revision 2024-11-05",
+     "page": "https://modelcontextprotocol.io/specification/2024-11-05/server/tools"
+    },
+    {
+     "behaviour": "A human can deny tool calls",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Tools, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/server/tools"
+    },
+    {
+     "behaviour": "A human can deny tool calls",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Tools, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools"
+    },
+    {
+     "behaviour": "A human can deny tool calls",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Tools, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools"
+    },
+    {
+     "behaviour": "A human can deny tool calls",
+     "revision": "2026-07-28",
+     "word": "SHOULD",
+     "file": "Tools, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+    },
+    {
+     "behaviour": "Servers validate tool inputs, control access, rate limit and sanitise outputs",
+     "revision": "2024-11-05",
+     "word": "MUST",
+     "file": "Tools, revision 2024-11-05",
+     "page": "https://modelcontextprotocol.io/specification/2024-11-05/server/tools"
+    },
+    {
+     "behaviour": "Servers validate tool inputs, control access, rate limit and sanitise outputs",
+     "revision": "2025-03-26",
+     "word": "MUST",
+     "file": "Tools, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/server/tools"
+    },
+    {
+     "behaviour": "Servers validate tool inputs, control access, rate limit and sanitise outputs",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Tools, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools"
+    },
+    {
+     "behaviour": "Servers validate tool inputs, control access, rate limit and sanitise outputs",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Tools, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools"
+    },
+    {
+     "behaviour": "Servers validate tool inputs, control access, rate limit and sanitise outputs",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Tools, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+    },
+    {
+     "behaviour": "Clients confirm sensitive operations and validate results before the model sees them",
+     "revision": "2024-11-05",
+     "word": "SHOULD",
+     "file": "Tools, revision 2024-11-05",
+     "page": "https://modelcontextprotocol.io/specification/2024-11-05/server/tools"
+    },
+    {
+     "behaviour": "Clients confirm sensitive operations and validate results before the model sees them",
+     "revision": "2025-03-26",
+     "word": "SHOULD",
+     "file": "Tools, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/server/tools"
+    },
+    {
+     "behaviour": "Clients confirm sensitive operations and validate results before the model sees them",
+     "revision": "2025-06-18",
+     "word": "SHOULD",
+     "file": "Tools, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools"
+    },
+    {
+     "behaviour": "Clients confirm sensitive operations and validate results before the model sees them",
+     "revision": "2025-11-25",
+     "word": "SHOULD",
+     "file": "Tools, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools"
+    },
+    {
+     "behaviour": "Clients confirm sensitive operations and validate results before the model sees them",
+     "revision": "2026-07-28",
+     "word": "SHOULD",
+     "file": "Tools, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+    },
+    {
+     "behaviour": "Clients treat tool annotations as untrusted unless the server is trusted",
+     "revision": "2025-03-26",
+     "word": "MUST",
+     "file": "Tools, revision 2025-03-26",
+     "page": "https://modelcontextprotocol.io/specification/2025-03-26/server/tools"
+    },
+    {
+     "behaviour": "Clients treat tool annotations as untrusted unless the server is trusted",
+     "revision": "2025-06-18",
+     "word": "MUST",
+     "file": "Tools, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools"
+    },
+    {
+     "behaviour": "Clients treat tool annotations as untrusted unless the server is trusted",
+     "revision": "2025-11-25",
+     "word": "MUST",
+     "file": "Tools, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools"
+    },
+    {
+     "behaviour": "Clients treat tool annotations as untrusted unless the server is trusted",
+     "revision": "2026-07-28",
+     "word": "MUST",
+     "file": "Tools, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+    },
+    {
+     "behaviour": "Servers never ask for sensitive information through elicitation forms",
+     "revision": "2025-06-18",
+     "word": "MUST NOT",
+     "file": "Elicitation, revision 2025-06-18",
+     "page": "https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation"
+    },
+    {
+     "behaviour": "Servers never ask for sensitive information through elicitation forms",
+     "revision": "2025-11-25",
+     "word": "MUST NOT",
+     "file": "Elicitation, revision 2025-11-25",
+     "page": "https://modelcontextprotocol.io/specification/2025-11-25/client/elicitation"
+    },
+    {
+     "behaviour": "Servers never ask for sensitive information through elicitation forms",
+     "revision": "2026-07-28",
+     "word": "MUST NOT",
+     "file": "Elicitation, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation"
+    },
+    {
+     "behaviour": "Roots, Sampling and Logging",
+     "revision": "2024-11-05",
+     "word": "Active",
+     "file": "documentation index (list of revisions)",
+     "page": "https://modelcontextprotocol.io/"
+    },
+    {
+     "behaviour": "Roots, Sampling and Logging",
+     "revision": "2025-03-26",
+     "word": "Active",
+     "file": "documentation index (list of revisions)",
+     "page": "https://modelcontextprotocol.io/"
+    },
+    {
+     "behaviour": "Roots, Sampling and Logging",
+     "revision": "2025-06-18",
+     "word": "Active",
+     "file": "documentation index (list of revisions)",
+     "page": "https://modelcontextprotocol.io/"
+    },
+    {
+     "behaviour": "Roots, Sampling and Logging",
+     "revision": "2025-11-25",
+     "word": "Active",
+     "file": "documentation index (list of revisions)",
+     "page": "https://modelcontextprotocol.io/"
+    },
+    {
+     "behaviour": "Roots, Sampling and Logging",
+     "revision": "2026-07-28",
+     "word": "Deprecated",
+     "file": "Deprecated features registry, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/deprecated"
+    },
+    {
+     "behaviour": "A deprecation window of at least twelve months",
+     "revision": "2026-07-28",
+     "word": "Adopted",
+     "file": "Key changes, revision 2026-07-28",
+     "page": "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+    }
+   ]
+  },
+  {
+   "id": "upgrades",
+   "title": "Changes between adjacent revisions",
+   "columns": [
+    {
+     "key": "from",
+     "label": "From"
+    },
+    {
+     "key": "to",
+     "label": "To"
+    },
+    {
+     "key": "behaviour",
+     "label": "Behaviour"
+    },
+    {
+     "key": "change",
+     "label": "Change"
+    }
+   ],
+   "rows": [
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "The HTTP+SSE transport",
+     "change": "removed"
+    },
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "JSON-RPC batching",
+     "change": "new"
+    },
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "Session ids are globally unique and cryptographically secure",
+     "change": "new"
+    },
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "HTTP implementations that authorise follow the OAuth 2.1 profile",
+     "change": "new"
+    },
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "Stdio servers take credentials from the environment instead",
+     "change": "new"
+    },
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "Clients use PKCE",
+     "change": "new"
+    },
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "change": "new"
+    },
+    {
+     "from": "2024-11-05",
+     "to": "2025-03-26",
+     "behaviour": "Clients treat tool annotations as untrusted unless the server is trusted",
+     "change": "new"
+    },
+    {
+     "from": "2025-03-26",
+     "to": "2025-06-18",
+     "behaviour": "JSON-RPC batching",
+     "change": "removed"
+    },
+    {
+     "from": "2025-03-26",
+     "to": "2025-06-18",
+     "behaviour": "Clients send the protocol version header on HTTP",
+     "change": "new"
+    },
+    {
+     "from": "2025-03-26",
+     "to": "2025-06-18",
+     "behaviour": "Servers publish OAuth Protected Resource Metadata (RFC 9728)",
+     "change": "new"
+    },
+    {
+     "from": "2025-03-26",
+     "to": "2025-06-18",
+     "behaviour": "Clients send Resource Indicators (RFC 8707)",
+     "change": "new"
+    },
+    {
+     "from": "2025-03-26",
+     "to": "2025-06-18",
+     "behaviour": "Servers accept only tokens issued for them",
+     "change": "new"
+    },
+    {
+     "from": "2025-03-26",
+     "to": "2025-06-18",
+     "behaviour": "Clients send no token from another authorization server",
+     "change": "new"
+    },
+    {
+     "from": "2025-03-26",
+     "to": "2025-06-18",
+     "behaviour": "Servers never ask for sensitive information through elicitation forms",
+     "change": "new"
+    },
+    {
+     "from": "2025-06-18",
+     "to": "2025-11-25",
+     "behaviour": "Servers answer an invalid Origin with HTTP 403",
+     "change": "new"
+    },
+    {
+     "from": "2025-06-18",
+     "to": "2025-11-25",
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "change": "loosened"
+    },
+    {
+     "from": "2025-06-18",
+     "to": "2025-11-25",
+     "behaviour": "Client ID Metadata Documents",
+     "change": "new"
+    },
+    {
+     "from": "2025-06-18",
+     "to": "2025-11-25",
+     "behaviour": "Clients support both authorization server metadata and OpenID Connect discovery",
+     "change": "new"
+    },
+    {
+     "from": "2025-11-25",
+     "to": "2026-07-28",
+     "behaviour": "The HTTP+SSE transport",
+     "change": "deprecated"
+    },
+    {
+     "from": "2025-11-25",
+     "to": "2026-07-28",
+     "behaviour": "Session ids are globally unique and cryptographically secure",
+     "change": "removed"
+    },
+    {
+     "from": "2025-11-25",
+     "to": "2026-07-28",
+     "behaviour": "Dynamic Client Registration (RFC 7591)",
+     "change": "deprecated"
+    },
+    {
+     "from": "2025-11-25",
+     "to": "2026-07-28",
+     "behaviour": "Clients validate a present iss in the authorization response (RFC 9207)",
+     "change": "new"
+    },
+    {
+     "from": "2025-11-25",
+     "to": "2026-07-28",
+     "behaviour": "Clients bind stored credentials to the issuing authorization server",
+     "change": "new"
+    },
+    {
+     "from": "2025-11-25",
+     "to": "2026-07-28",
+     "behaviour": "Roots, Sampling and Logging",
+     "change": "deprecated"
+    },
+    {
+     "from": "2025-11-25",
+     "to": "2026-07-28",
+     "behaviour": "A deprecation window of at least twelve months",
+     "change": "new"
+    }
+   ]
+  },
+  {
+   "id": "watch",
+   "title": "Daily watch",
+   "columns": [
+    {
+     "key": "latest",
+     "label": "Latest released revision"
+    },
+    {
+     "key": "draftChanges",
+     "label": "Changes in the draft changelog"
+    },
+    {
+     "key": "changedFiles",
+     "label": "Cited files changed since verified"
+    }
+   ],
+   "rows": [
+    {
+     "latest": "2026-07-28",
+     "draftChanges": 2,
+     "changedFiles": 0
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/mcp-revision-security-matrix/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/mcp-revision-security-matrix/data.csv"
+}

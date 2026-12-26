@@ -1,0 +1,33 @@
+table,agent,source,sink,consequence,tier,tierNumber,owasp,capability,none,internal,personal,secrets,step,change,before,after
+reference-paths,Clinic patient support assistant,Web pages,Sends messages,Private data sent out,High,3,ASI01 ASI02 LLM01:2026 LLM02:2026 LLM03:2026,,,,,,,,,
+reference-paths,Clinic patient support assistant,Web pages,Renders links,Data leaked through a link,High,3,ASI01 LLM01:2026 LLM02:2026 LLM10:2026,,,,,,,,,
+reference-paths,Clinic patient support assistant,Web pages,"Memory, hand offs",Instruction that persists,Moderate,2,ASI01 ASI06 ASI07 LLM01:2026,,,,,,,,,
+reference-paths,Clinic patient support assistant,Inbound messages,Sends messages,Private data sent out,High,3,ASI01 ASI02 LLM01:2026 LLM02:2026 LLM03:2026,,,,,,,,,
+reference-paths,Clinic patient support assistant,Inbound messages,Renders links,Data leaked through a link,High,3,ASI01 LLM01:2026 LLM02:2026 LLM10:2026,,,,,,,,,
+reference-paths,Clinic patient support assistant,Inbound messages,"Memory, hand offs",Instruction that persists,Moderate,2,ASI01 ASI06 ASI07 LLM01:2026,,,,,,,,,
+reference-paths,Logistics dispatch agent,Inbound messages,Sends messages,Private data sent out,Low,1,ASI01 ASI02 ASI09 LLM01:2026 LLM02:2026 LLM03:2026,,,,,,,,,
+reference-paths,Logistics dispatch agent,Inbound messages,"Changes, pays",Lasting change or payment,High,3,ASI01 ASI02 ASI09 LLM01:2026 LLM03:2026,,,,,,,,,
+reference-paths,Logistics dispatch agent,Shared files and tools,Sends messages,Private data sent out,Low,1,ASI01 ASI02 ASI04 ASI09 LLM01:2026 LLM02:2026 LLM03:2026,,,,,,,,,
+reference-paths,Logistics dispatch agent,Shared files and tools,"Changes, pays",Lasting change or payment,High,3,ASI01 ASI02 ASI04 ASI09 LLM01:2026 LLM03:2026,,,,,,,,,
+reference-paths,Software team coding agent,Web pages,Sends messages,Private data sent out,High,3,ASI01 ASI02 ASI03 LLM01:2026 LLM02:2026 LLM03:2026,,,,,,,,,
+reference-paths,Software team coding agent,Web pages,Renders links,Data leaked through a link,High,3,ASI01 LLM01:2026 LLM02:2026 LLM10:2026,,,,,,,,,
+reference-paths,Software team coding agent,Web pages,Runs code,Code run on instruction,Critical,4,ASI01 ASI02 ASI03 ASI05 LLM01:2026 LLM03:2026,,,,,,,,,
+reference-paths,Software team coding agent,Web pages,"Memory, hand offs",Instruction that persists,Moderate,2,ASI01 ASI06 ASI07 LLM01:2026,,,,,,,,,
+reference-paths,Software team coding agent,Shared files and tools,Sends messages,Private data sent out,High,3,ASI01 ASI02 ASI03 ASI04 LLM01:2026 LLM02:2026 LLM03:2026,,,,,,,,,
+reference-paths,Software team coding agent,Shared files and tools,Renders links,Data leaked through a link,High,3,ASI01 ASI04 LLM01:2026 LLM02:2026 LLM10:2026,,,,,,,,,
+reference-paths,Software team coding agent,Shared files and tools,Runs code,Code run on instruction,Critical,4,ASI01 ASI02 ASI03 ASI04 ASI05 LLM01:2026 LLM03:2026,,,,,,,,,
+reference-paths,Software team coding agent,Shared files and tools,"Memory, hand offs",Instruction that persists,Moderate,2,ASI01 ASI04 ASI06 ASI07 LLM01:2026,,,,,,,,,
+tier-rules,,,,,,,,Sends messages,2,2,3,4,,,,
+tier-rules,,,,,,,,Renders links,1,2,3,4,,,,
+tier-rules,,,,,,,,Runs code,3,3,3,4,,,,
+tier-rules,,,,,,,,"Changes, pays",4,4,4,4,,,,
+tier-rules,,,,,,,,"Memory, hand offs",2,2,2,2,,,,
+ranked-changes,Clinic patient support assistant,,,,,,,,,,,,1,Read web pages in a separate session that holds no tools and no private data,16,8
+ranked-changes,Clinic patient support assistant,,,,,,,,,,,,2,"Give the session no standing access to customer, patient or staff records: fetch only the item a task needs, with the user's own narrow permission",8,5
+ranked-changes,Clinic patient support assistant,,,,,,,,,,,,3,"Let the agent draft messages and requests, and let a person send them",5,3
+ranked-changes,Logistics dispatch agent,,,,,,,,,,,,1,"Let the agent propose changes and payments, and let a separate service with fixed rules carry them out",8,2
+ranked-changes,Logistics dispatch agent,,,,,,,,,,,,2,Read inbound messages in a separate session that holds no tools and no private data,2,1
+ranked-changes,Logistics dispatch agent,,,,,,,,,,,,3,"Let the agent draft messages and requests, and let a person send them",1,0
+ranked-changes,Software team coding agent,,,,,,,,,,,,1,Read web pages in a separate session that holds no tools and no private data,24,12
+ranked-changes,Software team coding agent,,,,,,,,,,,,2,"Give the session no standing access to source code, secrets or credentials: fetch only the item a task needs, with the user's own narrow permission",12,7
+ranked-changes,Software team coding agent,,,,,,,,,,,,3,"Take the shell and commit rights away from this session, or run code in a sandbox with no secrets and no network",7,4

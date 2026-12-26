@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "MCP and AI agent security open data"
+abstract: "Model Context Protocol security requirements tracked revision by revision, and the attack paths of reference AI agents with the controls that cut them. CSV and JSON, CC BY 4.0."
+authors:
+  - name: "NoBreach Security"
+    website: "https://www.nobreachsecurity.com/"
+license: CC-BY-4.0
+url: "https://www.nobreachsecurity.com/tools/mcp-revision-security-matrix/"
+keywords:
+  - "Model Context Protocol"
+  - "MCP security"
+  - "AI agent security"
+  - "prompt injection"
+  - "open data"
