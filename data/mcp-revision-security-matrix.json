@@ -6,9 +6,9 @@
   "name": "NoBreach Security",
   "url": "https://www.nobreachsecurity.com/"
  },
- "description": "As of 9 December 2026, the latest released revision of the Model Context Protocol was 2026-07-28, and our matrix tracked 27 security relevant behaviours across five revisions, 14 of them MUST requirements at 2026-07-28. Revision 2026-07-28 changed 7 of the rows: it removed protocol sessions, required clients to check a present iss and to bind credentials to the issuing authorization server, and deprecated Dynamic Client Registration, Roots, Sampling and Logging. Deprecated features can be removed in the first revision released on or after 28 July 2027, under a policy with a deprecation window of at least twelve months. The draft changelog listed 2 changes on the date of the data.",
- "dataDate": "2026-12-09",
- "fetchedAt": "2026-12-09T22:56:22Z",
+ "description": "As of 26 December 2026, the latest released revision of the Model Context Protocol was 2026-07-28, and our matrix tracked 27 security relevant behaviours across five revisions, 14 of them MUST requirements at 2026-07-28. Revision 2026-07-28 changed 7 of the rows: it removed protocol sessions, required clients to check a present iss and to bind credentials to the issuing authorization server, and deprecated Dynamic Client Registration, Roots, Sampling and Logging. Deprecated features can be removed in the first revision released on or after 28 July 2027, under a policy with a deprecation window of at least twelve months. The draft changelog listed 5 changes on the date of the data.",
+ "dataDate": "2026-12-26",
+ "fetchedAt": "2026-12-26T19:50:18Z",
  "maxAgeDays": 10,
  "sample": false,
  "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
@@ -240,7 +240,7 @@
   {
    "id": "draft",
    "label": "Changes listed in the draft",
-   "value": 2
+   "value": 5
   },
   {
    "id": "review",
@@ -1500,7 +1500,7 @@
    "rows": [
     {
      "latest": "2026-07-28",
-     "draftChanges": 2,
+     "draftChanges": 5,
      "changedFiles": 0
     }
    ]

@@ -145,4 +145,4 @@ upgrades,,Clients validate a present iss in the authorization response (RFC 9207
 upgrades,,Clients bind stored credentials to the issuing authorization server,,,,,,,,,,,,,2025-11-25,2026-07-28,new,,,
 upgrades,,"Roots, Sampling and Logging",,,,,,,,,,,,,2025-11-25,2026-07-28,deprecated,,,
 upgrades,,A deprecation window of at least twelve months,,,,,,,,,,,,,2025-11-25,2026-07-28,new,,,
-watch,,,,,,,,,,,,,,,,,,2026-07-28,2,0
+watch,,,,,,,,,,,,,,,,,,2026-07-28,5,0
